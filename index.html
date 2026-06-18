@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio 2026</title>
+    <!-- Vinculación del archivo CSS. Ambos archivos DEBEN estar en la misma carpeta -->
+    <link rel="stylesheet" href="miestilo.css">
+    <!-- Tipografía Montserrat para estilo geométrico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="container">
+        <div class="nav-container">
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">HOME</a></li>
+                    <li><a href="Logofolio.html">Logofolio</a></li>
+                    <li><a href="POSTERS.html">Posters</a></li>
+                    <li><a href="Packaging.html">Packaging</a></li>
+                    <li><a href="Fotografia.html">Fotografia</a></li>
+                    <li><a href="Sobremi.html">Sobre Mi</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram">📸</a>
+                <a href="#" aria-label="GitHub">🐙</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="container hero">
+        <h1>
+            <span class="row-1">PORTA 2026</span>
+            <span class="row-2">FOLIO 2026</span>
+        </h1>
+    </section>
+
+    <!-- MAIN GRID CONTAINER -->
+    <main class="container main-layout">
+        
+        <!-- SECCIÓN DE TRABAJOS (IZQUIERDA) -->
+        <section class="content-area">
+            <div class="section-title">Works</div>
+            
+         <div class="works-grid">
+                <!-- Tarjeta 1: Gastro Lab -->
+                <article class="work-card">
+                    <div class="card-img-wrapper">
+                        <img src="img/logofolio.png" alt="Gastro Lab" class="project-img" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="card-info">
+                        <span class="card-tag">Diseño Grafico</span>
+                        <h3 class="card-title">LOGOFOLIO</h3>
+                        <p class="card-author">Diego Raudales</p>
+                        <li><a href="Logofolio.html">IR A LOGOFOLIO</a></li>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2: Poster Olvido -->
+                <article class="work-card">
+                    <div class="card-img-wrapper">
+                        <img src="img/fotografia dg.png" alt="Poster Olvido" class="project-img" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="card-info">
+                        <span class="card-tag">Fotografia</span>
+                        <h3 class="card-title">Poster Olvido</h3>
+                        <p class="card-author">Diego Raudales</p>
+                        <li><a href="Fotografia.html">IR A FOTOGRAFIA</a></li>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3: Poster Fútbol -->
+                <article class="work-card">
+                    <div class="card-img-wrapper">
+                        <img src="img/packaging dg.png" alt="Poster Fútbol" class="project-img" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="card-info">
+                        <span class="card-tag">Diseño Grafico</span>
+                        <h3 class="card-title">PACKAGING</h3>
+                        <p class="card-author">Diego Raudales</p>
+                        <li><a href="Packaging.html">IR A PACKAGING</a></li>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4: Poster Joker -->
+                <article class="work-card">
+                    <div class="card-img-wrapper">
+                        <img src="img/posters dg.png" alt="Poster Joker" class="project-img" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="card-info">
+                        <span class="card-tag">Diseño Grafico</span>
+                        <h3 class="card-title">POSTERS</h3>
+                        <p class="card-author">Diego Raudales</p>
+                        <li><a href="POSTERS.html">IR A POSTERS</a></li>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SIDEBAR BARRA LATERAL (DERECHA) -->
+        <aside>
+            <!-- Recent Posts -->
+            <div class="widget">
+                <h2 class="widget-title">Recent Posts</h2>
+                <ul class="post-list">
+                    <li class="post-item">
+                        <a href="#">Marca Personal, Campaña Global Disponible</a>
+                        <span class="post-date">Junio 23, 2026</span>
+                    </li>
+                    <li class="post-item">
+                        <a href="#">Nuevo Trabajo, Campaña Global Disponible</a>
+                        <span class="post-date">Junio 28, 2026</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Categories -->
+            <div class="widget">
+                <h2 class="widget-title">Categories</h2>
+                <ul class="category-list">
+                    <li><a href="#">Articles</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Fotografías</a></li>
+                </ul>
+            </div>
+
+            <!-- Proyectos Destacados -->
+            <div class="widget featured-box">
+                <h2 class="widget-title no-icon" style="justify-content: center; margin-top: 10px;">Proyectos Destacados</h2>
+                <ul class="featured-list">
+                    <li><a href="#">Marca Personal</a></li>
+                    <li><a href="#">Desarrollo Web</a></li>
+                    <li><a href="#">Fotografía Urbana</a></li>
+                    <li><a href="#">Logos Propios</a></li>
+                    <li><a href="#">Presentación Design</a></li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- ANUNCIO / TICKER INFERIOR -->
+    <div class="ticker-bar">
+        <p>★ <span>Nuevo Trabajo:</span> Campaña Global Disponible</p>
+    </div>
+
+    <!-- FOOTER BANNER -->
+    <footer>
+        <div class="container">
+            © 2026 XATAKA PORTFOLIO | Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
